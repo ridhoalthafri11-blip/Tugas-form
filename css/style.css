@@ -1,0 +1,133 @@
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background : linear-gradient(135deg, #667eea, #764ba2);
+    /* height: vh; */
+}
+
+
+form{
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+    width: 600px;
+    flex-direction: column;
+    display: flex;
+    margin: auto;
+}
+
+form label{
+    font-size: 1rem;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+form input{
+    width: auto;
+    border-radius: 14px;
+    padding: 12px;
+    border: 1px solid #ddd;
+
+}
+
+input:focus{
+    outline: none;
+    border: 2px solid #552e7d;
+}
+
+button{
+    padding: 12px;
+    border-radius: 14px;
+    border: none;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.no-hp-container {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    justify-content: space-between;;
+}
+
+.no-hp-container input{
+    width: 100%;
+}
+
+.submit-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;   
+    
+}
+form button{
+    width: 100%;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #764ba2, #667eea);
+    transition: 0.3s ease-in-out;
+}
+
+form select{
+    width: 100%;
+    border-radius: 14px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    background-color: white;
+}
+
+.name-container {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.name-container input{
+    width: 100%;
+}
+
+.title {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    gap: 210px;
+}
+
+table{
+    width: 80%;
+    margin: auto;
+    margin-top: 100px;
+    border-collapse: collapse;
+    text-align: center;
+    border-radius: 8px ;
+    box-shadow :  5px 5px 10px rgba(0, 0, 0, 0.5); 
+    overflow: hidden;
+    margin-bottom: 100px
+}
+
+th,td{
+    padding: 10px;
+}
+
+th{
+    background-color:rgb(88, 11, 143);
+    text-transform: uppercase;
+    color: white;
+}
+tr:nth-child(even){
+    background-color: rgba(255, 255, 255, 0.384);
+}
+tr:hover{
+    background-color: rgba(255, 255, 255, 0.3);
+}
+tr{
+    background-color: rgba(255, 255, 255, 0.682);
+}
